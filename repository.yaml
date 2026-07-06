@@ -1,0 +1,10 @@
+repository: playground
+owner: ugd-platform/platform-team
+maintainers:
+- '@ugd-platform/platform-team'
+tier: Tier 3
+criticality: Low
+dependencies: []
+consumers:
+- Engineers
+status: active
